@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Point Distributor</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="input-scene">
+      <div>
+        <label for="input-points">Puntos a repartir:</label>
+        <input type="number" name="input-points" id="input-points" value="" />
+      </div>
+      <div>
+        <label for="input-items">Items a recibir puntos:</label>
+        <textarea name="input-items" id="input-items" cols="40" rows="30"></textarea>
+      </div>
+      <button type="submit" id="start-button">Empezar</button>
+      <p id="input-error" hidden></p>
+    </div>
+
+    <div id="distributor-scene" hidden>
+      <p>Puntos repartidos: <span id="spent-points">0</span> / <span id="total-points"></span></p>
+      <div id="distributor-list">
+        <table id="distributor-list-table"></table>
+      </div>
+      <button type="submit" id="end-button">Fin</button>
+    </div>
+
+    <div id="result-scene" hidden>
+      <div id="result-list">
+        <table id="result-list-table"></table>
+      </div>
+    </div>
+    <script src="scripts.js"></script>
+  </body>
+</html>

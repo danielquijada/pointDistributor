@@ -1,0 +1,13 @@
+label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+button, span.count {
+  padding: 10px;
+}
+
+td {
+  padding-bottom: 7px;
+  padding-top: 7px;
+}
